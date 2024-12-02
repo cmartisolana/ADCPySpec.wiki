@@ -11,16 +11,14 @@
 
 ## Installation Guide
 
-### Installation Guide for ADCPySpec
-
-#### Prerequisites
+### Prerequisites
 
 Before installing the `ADCPySpec` package, ensure you have the following software installed:
 
 - Python 3.6 or higher: You can download Python from [https://www.python.org/downloads/](https://www.python.org/downloads/).
 - Git (optional, for cloning the repository): You can install Git from [https://git-scm.com/](https://git-scm.com/).
 
-#### Installation Steps
+### Installation Steps
 
 You can install the `ADCPySpec` package by following these steps:
 
@@ -55,7 +53,7 @@ You can install the `ADCPySpec` package by following these steps:
    pip install ADCPySpec
    ```
 
-#### Dependencies
+### Dependencies
 
 The package requires the following dependencies, which will be installed automatically:
 
@@ -63,7 +61,7 @@ The package requires the following dependencies, which will be installed automat
 - `scipy`: Scientific library for Python used for signal processing.
 - `pytest`: Testing framework used for unit testing.
 
-#### Usage
+### Usage
 
 After installation, you can use the package in your Python projects by importing the necessary classes:
 
@@ -84,7 +82,7 @@ If you installed the package using the `console_scripts` entry point, you can al
 adcpy_spec
 ```
 
-#### Running Tests
+### Running Tests
 
 The package includes unit tests using `pytest`. To run the tests, navigate to the root directory and use:
 
@@ -94,7 +92,7 @@ pytest tests/
 
 This will execute all the test cases in the `tests` directory to ensure that everything is working correctly.
 
-#### Uninstallation
+### Uninstallation
 
 To uninstall the package, use the following command:
 
@@ -102,7 +100,7 @@ To uninstall the package, use the following command:
 pip uninstall ADCPySpec
 ```
 
-#### Troubleshooting
+### Troubleshooting
 
 - **Missing Dependencies**: If you encounter errors related to missing dependencies, ensure that you have installed all the required packages by running:
   ```bash
@@ -119,7 +117,7 @@ pip uninstall ADCPySpec
   python --version
   ```
 
-#### Additional Notes
+### Additional Notes
 
 - **Virtual Environment**: It is highly recommended to use a virtual environment to manage dependencies. You can create a virtual environment with:
   ```bash
