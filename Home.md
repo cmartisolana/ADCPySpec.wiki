@@ -1,4 +1,4 @@
-# ADCPySpec Wiki
+# ADCPySpec
 
 ## Overview
 **ADCPySpec** is a Python package designed for spectral analysis of Acoustic Doppler Current Profiler (ADCP) data. It provides tools for processing, analyzing, and visualizing the frequency content of oceanographic velocity measurements. ADCPySpec simplifies the workflow for spectral calculations and enhances understanding of oceanographic dynamics.
