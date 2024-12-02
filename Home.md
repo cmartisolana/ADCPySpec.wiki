@@ -9,19 +9,129 @@
 - **Visualization:** Generate plots for spectral densities, coherence, and phase.
 - **Modularity:** Designed with extensible functions for custom workflows.
 
-## Installation
-To install ADCPySpec, clone the repository and use `pip` to install the dependencies:
+## Installation Guide
+
+### Installation Guide for ADCPySpec
+
+#### Prerequisites
+
+Before installing the `ADCPySpec` package, ensure you have the following software installed:
+
+- Python 3.6 or higher: You can download Python from [https://www.python.org/downloads/](https://www.python.org/downloads/).
+- Git (optional, for cloning the repository): You can install Git from [https://git-scm.com/](https://git-scm.com/).
+
+#### Installation Steps
+
+You can install the `ADCPySpec` package by following these steps:
+
+1. **Clone the Repository (Optional)**
+
+   If you want to work with the latest version from the source code, clone the repository from GitHub:
+
+   ```bash
+   git clone https://github.com/cmartisolana/ADCPySpec.git
+   cd ADCPySpec
+   ```
+
+2. **Install Using `setup.py`**
+
+   To install the package and its dependencies, run the following command from the root of the repository:
+
+   ```bash
+   pip install .
+   ```
+
+   Alternatively, if you want to install the package in **editable mode** (useful for development purposes):
+
+   ```bash
+   pip install -e .
+   ```
+
+3. **Install from PyPI (Future Option)**
+
+   Once the package is available on PyPI, you can install it using:
+
+   ```bash
+   pip install ADCPySpec
+   ```
+
+#### Dependencies
+
+The package requires the following dependencies, which will be installed automatically:
+
+- `numpy`: Fundamental package for numerical computations in Python.
+- `scipy`: Scientific library for Python used for signal processing.
+- `pytest`: Testing framework used for unit testing.
+
+#### Usage
+
+After installation, you can use the package in your Python projects by importing the necessary classes:
+
+```python
+from ADCPySpec.spectrum_processor_script import SpectrumProcessor
+from ADCPySpec.helmholtz_processor_script import HelmholtzProcessor
+
+# Example usage
+x = np.linspace(0, 10, 100)
+y1 = np.sin(x)
+y2 = np.cos(x)
+processor = SpectrumProcessor(x, y1, y2)
+```
+
+If you installed the package using the `console_scripts` entry point, you can also use the command-line tool:
 
 ```bash
-# Clone the repository
-git clone https://github.com/cmartisolana/ADCPySpec.git
-
-# Navigate to the repository
-cd ADCPySpec
-
-# Install dependencies
-pip install -r requirements.txt
+adcpy_spec
 ```
+
+#### Running Tests
+
+The package includes unit tests using `pytest`. To run the tests, navigate to the root directory and use:
+
+```bash
+pytest tests/
+```
+
+This will execute all the test cases in the `tests` directory to ensure that everything is working correctly.
+
+#### Uninstallation
+
+To uninstall the package, use the following command:
+
+```bash
+pip uninstall ADCPySpec
+```
+
+#### Troubleshooting
+
+- **Missing Dependencies**: If you encounter errors related to missing dependencies, ensure that you have installed all the required packages by running:
+  ```bash
+  pip install -r requirements.txt
+  ```
+
+- **Permission Issues**: If you encounter permission errors, try using `pip` with the `--user` flag:
+  ```bash
+  pip install . --user
+  ```
+
+- **Python Version Compatibility**: Ensure you are using Python 3.6 or higher. You can check your Python version with:
+  ```bash
+  python --version
+  ```
+
+#### Additional Notes
+
+- **Virtual Environment**: It is highly recommended to use a virtual environment to manage dependencies. You can create a virtual environment with:
+  ```bash
+  python -m venv venv
+  source venv/bin/activate  # On Windows use `venv\Scripts\activate`
+  ```
+
+- **Updating the Package**: If you need to update the package after changes have been made:
+  ```bash
+  git pull
+  pip install . --upgrade
+  ```
 
 ## Getting Started
 ### Example Workflow
